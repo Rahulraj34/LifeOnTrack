@@ -1,0 +1,6 @@
+node_modules/
+.env
+build/
+.DS_Store
+*.loggit remote add origin https://github.com/YOUR_USERNAME/LifeOnTrack.git
+git push -u origin main
